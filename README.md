@@ -37,6 +37,7 @@ The cap at 3 is what keeps memory bounded; an uncapped cart is not regular.
 pip install -r requirements.txt
 pytest -q
 python dfa.py dialogues.jsonl   # prints the table and writes results.md
+python trace.py
 ```
 
 **Metric:** LLM-call reduction = 1 − (LLM turns ÷ total turns) per dialogue type, against a baseline that
